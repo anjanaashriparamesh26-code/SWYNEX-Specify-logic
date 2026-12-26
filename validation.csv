@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (reset=0 enable=1 a=1 b=1),1,1,PASS,python_log.txt V01; simulation_log.txt S01
+T02,Missing input (input_a empty; synthetic),REJECT missing input_a,REJECT missing input_a,PASS,python_log.txt V02; simulation_log.txt S03 (modelled as x)
+T03,Constraint violation (input_a=2; synthetic),REJECT non-binary input_a,REJECT non-binary input_a,PASS,python_log.txt V03
